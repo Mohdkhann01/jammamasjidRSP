@@ -1,0 +1,229 @@
+header nav {
+  gap: clamp(17px, 2vw, 31px);
+}
+.reporttools {
+  margin-top: 20px;
+  max-width: 100%;
+}
+.reporttools .controls {
+  justify-content: flex-end;
+}
+.reporttools select {
+  min-height: 39px;
+  padding-block: 7px;
+  font-size: 0.92rem;
+}
+.reporttools .notice {
+  margin-top: 10px;
+}
+.paper {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.paper:before {
+  content: '';
+  position: absolute;
+  inset: 18% 22% 0;
+  background: center/contain url('/mark.svg') no-repeat;
+  opacity: 0.058;
+  z-index: -1;
+  print-color-adjust: exact;
+}
+.paper.masjid {
+  border-top: 5px solid var(--green);
+}
+.paper.madrasa {
+  border-top: 5px solid #c99139;
+  --green: #15536a;
+  --mint: #eff8fb;
+}
+.paper.madrasa:before {
+  background-image: url('/book.svg');
+}
+.paper.madrasa h3 {
+  color: #13546a;
+}
+.paper .line {
+  justify-content: center;
+}
+.paper .line strong {
+  font-size: 0.89rem;
+  letter-spacing: 0.02em;
+}
+.verify-state {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  color: var(--green);
+  font-weight: 650;
+  margin-block: 20px 12px;
+}
+.verify-state.bad,
+.red-text {
+  color: var(--red);
+}
+.verify-page .amount {
+  background: var(--mint);
+}
+.rent-totals {
+  gap: 18px;
+}
+.rent-totals strong {
+  display: block;
+  font-size: 1.4rem;
+  margin-top: 5px;
+}
+.rent-totals > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.rental-filter input[type='search'] {
+  max-width: 380px;
+}
+.activity input[type='search'] {
+  width: 190px;
+  min-height: 37px;
+  padding: 6px 12px;
+  font-size: 0.91rem;
+}
+.activity td,
+.activity th {
+  font-size: 0.91rem;
+  white-space: normal;
+  min-width: 86px;
+  overflow-wrap: anywhere;
+}
+.activity td:first-child {
+  min-width: 125px;
+}
+.activity td:last-child {
+  min-width: 92px;
+}
+.activity .pages {
+  margin: 15px 0 0;
+}
+details {
+  overflow-wrap: anywhere;
+}
+summary {
+  color: var(--green);
+  font-weight: 650;
+  cursor: pointer;
+  padding: 6px 0;
+}
+.panel h3,
+.panel p,
+.panel small,
+.paper dd {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1130px) and (min-width: 936px) {
+  header nav {
+    gap: 15px;
+  }
+  header nav a {
+    font-size: 0.9rem;
+  }
+  .utilities {
+    gap: 12px;
+  }
+  header .btn {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .rent-totals {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .rent-totals strong {
+    font-size: 1.15rem;
+  }
+  .subnav nav {
+    gap: 6px;
+  }
+  .subnav nav a {
+    font-size: 0.81rem;
+  }
+  .activity table,
+  .activity tbody {
+    display: block;
+  }
+  .activity thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .activity .table-frame tr {
+    display: block;
+    padding: 14px 0;
+  }
+  .activity .table-frame tr > td {
+    min-width: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    text-align: right;
+    padding: 4px 0;
+    font-size: 0.9rem;
+  }
+  .activity .table-frame tr > td:before {
+    content: attr(data-label);
+    color: var(--muted);
+    white-space: nowrap;
+    font-size: 0.84rem;
+  }
+  .activity td:empty {
+    display: none !important;
+  }
+}
+@media (max-width: 600px) {
+  .subnav nav a {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+  }
+  .subnav nav {
+    height: 62px;
+  }
+  .activity .controls {
+    width: 100%;
+  }
+  .activity input[type='search'] {
+    flex: 1;
+    min-width: 100px;
+  }
+  .reporttools .controls {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  .reporttools select,
+  .reporttools .btn {
+    font-size: 0.85rem;
+  }
+  .reporttools .select {
+    max-width: 53%;
+  }
+  .reporttools select {
+    padding: 7px 30px 7px 10px;
+  }
+  .reporttools .select .right {
+    right: 8px;
+  }
+  .fund-card .controls {
+    gap: 6px;
+  }
+  .fund-card .controls .btn {
+    padding: 8px;
+    font-size: 0.84rem;
+  }
+  .subnav nav a {
+    font-size: 0.79rem;
+  }
+}

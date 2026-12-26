@@ -1,0 +1,10 @@
+<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+ <g fill="#04764f">
+ <path d="M33.4 3a5.6 5.6 0 1 0 3.3 7.8A6.5 6.5 0 1 1 33.4 3"/>
+ <path d="M30 12C26 20 8 21 15 36h30c7-15-11-16-15-24Z"/>
+ <path d="M15 38h30v15h-9v-6c0-4-6-7-6-7s-6 3-6 7v6h-9Z"/>
+ <path id="minaret" d="M5 53V30l-2-4h10l-2 4v23ZM4 24Q3 18 8 14Q13 18 12 24Z"/>
+ <use href="#minaret" x="44"/>
+ <path d="M2 55h56v2H2z"/>
+ </g>
+</svg>
